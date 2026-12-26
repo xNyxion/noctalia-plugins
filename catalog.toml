@@ -18,3 +18,16 @@ deprecated   = false
 plugin_api   = 24
 tags         = ["media", "radio", "audio", "metal", "network"]
 dependencies = ["mpv"]
+
+[[plugin]]
+id           = "nyx/codexbar-meter"
+name         = "CodexBar Meter"
+version      = "1.1.0"
+author       = "salemsayed"
+license      = "MIT"
+icon         = "chart-donut-3"
+description  = "A native CodexBar-powered usage meter for enabled AI providers."
+deprecated   = false
+plugin_api   = 43
+tags         = ["bar", "panel", "ai", "indicator", "utility"]
+dependencies = ["codexbar", "timeout"]

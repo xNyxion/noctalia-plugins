@@ -20,6 +20,7 @@ noctalia-plugins/
 | Plugin | id | Requires | Description |
 |---|---|---|---|
 | Radio Player | `nyx/radio-player` | `mpv` | Bar widget plus click-out panel for internet radio: play/pause, next/prev, station list. |
+| CodexBar Meter | `nyx/codexbar-meter` | `codexbar`, `timeout` | Fork of `salemsayed/codexbar-meter`: balance providers show only the amount in the bar. |
 
 ## Using this repo as a plugin source
 
