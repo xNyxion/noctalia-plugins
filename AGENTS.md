@@ -9,6 +9,7 @@ Source repo for Noctalia v5 desktop-shell plugins written in Luau. No build step
 - `catalog.toml`: plugin index read by the store.
 - `radio-player/`: internet radio via `mpv`. `service.luau` owns playback, favorites and search; `panel.luau` and `widget.luau` are UI only.
 - `codexbar-meter/`: fork of an upstream plugin, showing AI usage from the `codexbar` CLI. `bar_widget.luau` fetches the data; `panel.luau` displays it.
+- `emacs-submap/`: bar icon shown while Umbriel's `emacs` submap is active.
 
 Each plugin has a `plugin.toml` manifest, `translations/` and its own `AGENTS.md`. Read that file before editing the plugin.
 

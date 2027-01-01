@@ -31,3 +31,16 @@ deprecated   = false
 plugin_api   = 43
 tags         = ["bar", "panel", "ai", "indicator", "utility"]
 dependencies = ["codexbar", "timeout"]
+
+[[plugin]]
+id           = "nyx/emacs-submap"
+name         = "Emacs Submap"
+version      = "1.0.0"
+author       = "nyx"
+license      = "MIT"
+icon         = "keyboard"
+description  = "Shows the Emacs icon in the bar while Umbriel's emacs submap is active."
+deprecated   = false
+plugin_api   = 54
+tags         = ["umbriel", "bar", "indicator"]
+dependencies = ["umbriel", "emacs"]

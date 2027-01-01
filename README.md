@@ -21,6 +21,7 @@ noctalia-plugins/
 |---|---|---|---|
 | Radio Player | `nyx/radio-player` | `mpv` | Bar widget plus click-out panel for internet radio: play/pause, next/prev, station list. |
 | CodexBar Meter | `nyx/codexbar-meter` | `codexbar`, `timeout` | Fork of `salemsayed/codexbar-meter`: balance providers show only the amount in the bar. |
+| Emacs Submap | `nyx/emacs-submap` | `umbriel`, `emacs` | Emacs icon in the bar while the `emacs` submap is active. |
 
 ## Using this repo as a plugin source
 

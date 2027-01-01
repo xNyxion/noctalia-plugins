@@ -1,0 +1,14 @@
+id          = "nyx/emacs-submap"
+name        = "Emacs Submap"
+version     = "1.0.0"
+plugin_api  = 54
+author      = "nyx"
+license     = "MIT"
+icon        = "keyboard"
+description = "Shows the Emacs icon in the bar while Umbriel's emacs submap is active."
+tags        = ["umbriel", "bar", "indicator"]
+dependencies = ["umbriel", "emacs"]
+
+[[widget]]
+id    = "bar"
+entry = "widget.luau"
